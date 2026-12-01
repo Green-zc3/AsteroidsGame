@@ -28,7 +28,7 @@ public void draw()
    for (int i = 0; i< b.size(); i++) {
      b.get(i).move();
      b.get(i).show();
-     float d = dist(ship.getX(), ship.getY(), b.get(i).getX(), b.get(i).getY());
+     double d = dist((float)ship.getX(), (float)ship.getY(), b.get(i).getX(), b.get(i).getY());
        if(d < 20){
          b.remove(i);
             i--;
