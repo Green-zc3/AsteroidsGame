@@ -29,8 +29,10 @@ public void draw()
      b.get(i).move();
      b.get(i).show();
      float d = dist(ship.getX(), ship.getY(), b.get(i).getX(), b.get(i).getY());
-       if(d < 10)
+       if(d < 20){
          b.remove(i);
+            i--;
+      }
    }
    
     ship.move();
