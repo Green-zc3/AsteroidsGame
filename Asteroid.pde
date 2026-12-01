@@ -14,8 +14,8 @@ class Asteroid extends Floater {
     rotSpeed = (Math.random()*4.0)-2.0;
   }//end asteroid
   
-  public float getX () {return (float) myCenterX;}
-  public float getY () {return (float) myCenterY;}
+  public double getX () {return  myCenterX;}
+  public double getY () {return myCenterY;}
     
   
   
