@@ -1,6 +1,7 @@
 Spaceship ship;
 Star [] sky = new Star [600];
 ArrayList <Asteroid> b;
+ArrayList <Bullet> pew = new ArrayList <Bullet> ();
 float angle = 0;
 
 public void setup() 
@@ -16,6 +17,7 @@ public void setup()
   for(int i = 0; i< 30; i++)
     b.add(new Asteroid());
 }
+
 public void draw() 
 {
   
@@ -32,7 +34,12 @@ public void draw()
        if(d < 20){
          b.remove(i);
             i--;
-      }
+       }
+   }
+   
+   for(int i = 0; i<pew.size(); i++){
+     pew.get(i).move();
+     pew.get(i).show();
    }
    
     ship.move();
