@@ -21,7 +21,10 @@ class Spaceship extends Floater
        
     }//end hyperspace
       
-  public float getX () {return (float) myCenterX;}
-  public float getY () {return (float) myCenterY;} 
+  public double getX () {return  myCenterX;}
+  public double getY () {return  myCenterY;} 
+  public double getXspeed (){return myXspeed;}
+  public double getYspeed () {return myYspeed;}
+  public double getPointDirection(){return myPointDirection;}
   
 }//end extend
