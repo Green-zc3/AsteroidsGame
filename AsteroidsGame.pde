@@ -37,20 +37,19 @@ public void draw()
        }
    }
    
-   for(int i = 0; i<pew.size(); i++){
+   for(int i = 0; i <pew.size(); i++){
      pew.get(i).move();
      pew.get(i).show();
-     //float d = dist((float)pew.getX(), (float)pew.getY(), (float)b.get(i).getX(), (float)b.get(i).getY());
-     //  if(d < 20){
-     //    b.remove(i);
-      //      i--;
-  //     }
+     float d = dist((float)pew.getX(), (float)pew.getY(), (float)b.get(i).getX(), (float)b.get(i).getY());
+       if(d < 20){
+         b.remove(i);
+            i--;
+       }
    }
    
     ship.move();
     ship.show();
     
-  
 }
 
 public void keyPressed ()
