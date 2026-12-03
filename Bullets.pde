@@ -6,13 +6,15 @@ class Bullet extends Floater{
     myXspeed = ship.getXspeed();
     myYspeed = ship.getYspeed();
     myPointDirection = ship.getPointDirection();
-    accelerate(0.6);
+    accelerate(3);
   }//end constructers
   
   public void show(){
     
-    ellipse((float)myCenterX,(float)myCenterY,10,10);
+    ellipse((float)myCenterX,(float)myCenterY,10,16);
+    myColor = color(49,143,255); //try to get color
   }//end show
   
-  
+  //public double getX () {return  myCenterX;}
+//  public double getY () {return myCenterY;} 
 }//end bullet class
