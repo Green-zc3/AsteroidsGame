@@ -4,7 +4,7 @@ class Asteroid extends Floater {
   public Asteroid (){
     corners = 10;
     xCorners = new int[]{12,2,-4,-10,-12,-6,-12,-10,-4,2};
-    yCorners = new int[]{0,8,12,10, 4, 0, -4,-10,-12,-8};
+    yCorners = new int[]{0,8,12,10,4,0,-4,-10,-12,-8};
     myColor = color(255,3,251);
    myPointDirection = (int)(Math.random()*360);
     
