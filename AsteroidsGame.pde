@@ -30,7 +30,7 @@ public void draw()
    for (int i = 0; i< b.size(); i++) {
      b.get(i).move();
      b.get(i).show();
-     double d = dist((float)ship.getX(), (float)ship.getY(), b.get(i).getX(), b.get(i).getY());
+     float d = dist((float)ship.getX(), (float)ship.getY(), (float)b.get(i).getX(), (float)b.get(i).getY());
        if(d < 20){
          b.remove(i);
             i--;
@@ -40,6 +40,11 @@ public void draw()
    for(int i = 0; i<pew.size(); i++){
      pew.get(i).move();
      pew.get(i).show();
+     //float d = dist((float)pew.getX(), (float)pew.getY(), (float)b.get(i).getX(), (float)b.get(i).getY());
+     //  if(d < 20){
+     //    b.remove(i);
+      //      i--;
+  //     }
    }
    
     ship.move();
@@ -55,7 +60,7 @@ public void keyPressed ()
     {
        ship.turn(9);
     }
-    if(key == '2')//left
+     if(key == '2')//left
     {
       ship.turn (-9);
     }
@@ -65,9 +70,12 @@ public void keyPressed ()
       ship.accelerate (0.8);
     }
     
-    if (key == 'h')
+     if (key == 'h')
     {
       ship.hyperspace();
     }
+    
+    if(key == '5')
+     pew.add(new Bullet (ship));
     
   }//end key presss
