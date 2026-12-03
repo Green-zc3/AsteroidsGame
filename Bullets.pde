@@ -11,7 +11,7 @@ class Bullet extends Floater{
   
   public void show(){
     
-    ellipse((float)myCenterX,(float)myCenterY,10,16);
+    ellipse((float)myCenterX,(float)myCenterY,5,8);
     myColor = color(49,143,255); //try to get color
   }//end show
   
