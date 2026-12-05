@@ -37,7 +37,7 @@ public void draw()
        }
    }
    
-   for(int i = 0; i <pew.size(); i--){
+   for(int i = pew.size()-1; i >=0; i--){
      pew.get(i).move();
      pew.get(i).show();
      
@@ -45,6 +45,7 @@ public void draw()
      float d = dist((float)pew.get(i).getX(), (float)pew.get(i).getY(), (float)b.get(j).getX(), (float)b.get(j).getY());
        if(d < 20){
          b.remove(j);
+         pew.remove(i);
             break;//if remove bullet when htis pew.remove(i) break exits inner j loop and  prevents program from trying to check bullet that no longer exists
        }
    }// by separating i and j bulllet ans asteroid can be diff sizes and won't crash with outof bounds exception
